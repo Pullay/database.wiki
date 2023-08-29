@@ -1,2 +1,2 @@
-Install
+Install  
 Query Builder
